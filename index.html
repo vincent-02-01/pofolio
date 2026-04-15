@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact with Me - Developer" />
+  <title>Contact with Me!</title>
+
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #0f172a;
+      --sub: #64748b;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, sans-serif;
+    }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 560px;
+      padding: 24px;
+    }
+
+    .card {
+      padding: 40px 28px;
+      border-radius: 24px;
+      border: 1px solid var(--border);
+      text-align: center;
+      background: #fff;
+    }
+
+    .avatar {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      background: #f1f5f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 32px;
+      font-weight: 600;
+    }
+
+    .avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  overflow: hidden; /* QUAN TRỌNG */
+}
+
+.avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+      letter-spacing: -0.02em;
+    }
+
+    .tagline {
+      font-size: 1rem;
+      color: var(--sub);
+      line-height: 1.6;
+      margin-bottom: 30px;
+    }
+
+    .tech {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+      margin-bottom: 30px;
+    }
+
+    .tech span {
+      font-size: 0.8rem;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: #f8fafc;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .link-item {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--border);
+      font-size: 1rem;
+      transition: all 0.2s ease;
+    }
+
+    .link-item:hover {
+      background: #f1f5f9;
+      transform: translateY(-2px);
+    }
+
+    .icon {
+      font-size: 1.2rem;
+    }
+
+    .icon img {
+        width: 20px;
+        height: 20px;
+        }
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.8rem;
+      color: var(--sub);
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 1.8rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <div class="avatar">
+        <img src="https://s120-25-ava-talk.zadn.vn/5/87d009226a6acd99aedbe4c2e35c6991.jpg?key=BucmwwIKeE43DD2G7U8KjQ&time=1781479445"/>
+      </div>
+      <h1>Vincent Le</h1>
+
+      <div class="tagline">
+        Không chỉ là phần mềm, chúng tôi tiếp sức cho những ước mơ dang dở của bạn trong thời đại mới
+      </div>
+
+      <div class="tech">
+        <span>HTML</span><span>CSS</span><span>SCSS</span><span>JS</span>
+        <span>React</span><span>React Native</span>
+        <span>WordPress</span><span>PHP</span><span>Laravel</span>
+        <span>C#</span><span>WinForm</span><span>Blazor</span>
+        <span>Python</span>
+        <span>MySQL</span><span>SQL Server</span>
+      </div>
+
+      <div class="links">
+        <a class="link-item" href="https://zalo.me/0912745231"><span class="icon"><img src="./logo/zalo.jpg"/></span>Zalo</a>
+        <a class="link-item" href="https://www.tiktok.com/@vincent_le_01?lang=vi-VN"><span class="icon"><img src="./logo/tiktok.avif"/></span>TikTok</a>
+        <a class="link-item" href="https://web.facebook.com/halehai.dev"><span class="icon"><img src="./logo/facebook.png"/></span>Facebook</a>
+      </div>
+
+      <footer>
+        © Copyright Vincent Le. All Rights Reserved.
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
